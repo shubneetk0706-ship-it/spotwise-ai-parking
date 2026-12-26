@@ -1,0 +1,13 @@
+streamlit>=1.52
+langgraph>=1.0
+langchain-openai>=1.0
+sqlalchemy>=2.0
+psycopg[binary]>=3.2
+scikit-learn>=1.5
+folium>=0.19
+streamlit-folium>=0.25
+pandas>=2.2
+requests>=2.32
+pydantic>=2.8
+tzdata
+pytest>=8

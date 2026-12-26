@@ -1,0 +1,18 @@
+[theme]
+base = "light"
+primaryColor = "#1F4FD8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F4F9"
+textColor = "#10182B"
+baseRadius = "0.6rem"
+
+[theme.sidebar]
+backgroundColor = "#10182B"
+textColor = "#E9EDF5"
+secondaryBackgroundColor = "#1E2840"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+showEmailPrompt = false
