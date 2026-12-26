@@ -1,7 +1,14 @@
 # Spotwise
 
-An AI parking concierge for Gurugram, by Team Trifecta. Drivers chat in English or Hinglish, pick a space and send a request. A real owner accepts it. Student prototype: the spaces are sample data and no payment is taken.
 
+
+An AI-powered parking concierge for Gurugram, built by Team Trifecta.
+
+Spotwise connects drivers with parking owners through conversational AI. Drivers can discover parking spaces using English or Hinglish, submit booking requests, and receive confirmation from owners.
+
+Technology: Python · Streamlit · Gemini 3.8 Flash · Tavily · LangGraph · RAG · SQLite/Supabase
+
+Project status: Student prototype. Parking spaces and listings are sample data for demonstration purposes. No real payments are processed or collected.
 ## Run it
 
 Install Python from python.org (on Windows, tick "Add Python to PATH"). Then double-click `START_WINDOWS.bat`, or `START_MAC.command` on a Mac (first time: right-click, Open). It installs everything once, asks for your AI key and opens the app.
