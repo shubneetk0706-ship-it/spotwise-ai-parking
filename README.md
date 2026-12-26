@@ -7,6 +7,17 @@ An AI-powered parking concierge for Gurugram, built by Team Trifecta.
 Spotwise connects drivers with parking owners through conversational AI. Drivers can discover parking spaces using English or Hinglish, submit booking requests, and receive confirmation from owners.
 
 Technology: Python · Streamlit · Gemini 3.8 Flash · Tavily · LangGraph · RAG · SQLite/Supabase
+##AI and Search Configuration
+
+| Service | Purpose |
+|---|---|
+| Google Gemini 3.8 Flash | Conversational AI and query understanding |
+| Tavily | External web search |
+| LangGraph | Conversation workflow orchestration |
+| TF-IDF | Knowledge retrieval from parking policies |
+| Streamlit | Application interface |
+
+API credentials are stored in environment variables and should never be committed to GitHub.
 
 Project status: Student prototype. Parking spaces and listings are sample data for demonstration purposes. No real payments are processed or collected.
 ## Run it
@@ -22,9 +33,19 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-It works with no keys. To turn the AI model on, copy `.env.example` to `.env`, add `LLM_API_KEY` and restart. The sidebar shows whether the model is on.
+It works in rules-based mode without API keys.
 
-Demo logins: owners Asha 1111, Vikram 2222, Neeraj 3333. Control room 2468.
+To enable AI features, copy `.env.example` to `.env` and configure:
+
+- `LLM_API_KEY` — Google AI Studio API key.
+- `LLM_BASE_URL` — Gemini OpenAI-compatible endpoint.
+- `LLM_MODEL` — `gemini-3.8-flash`.
+- `TAVILY_API_KEY` — Tavily web-search API key.
+
+Restart the application after adding your keys. The sidebar indicates whether the AI model is enabled.
+
+
+
 
 Tests: `python -m pytest`
 
